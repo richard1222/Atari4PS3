@@ -66,3 +66,8 @@ Core sources remain upstream submodules. PS3 compatibility code lives in `shim/`
 ## License
 
 Atari4PS3-owned code is GPL-2.0-or-later; see [LICENSE](LICENSE). Emulator cores and third-party components retain their own licenses; see [notices](LICENSES/README.md).
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
