@@ -1,0 +1,18 @@
+# Atari4PS3
+
+> Atari launcher/emulator frontend for PS3 homebrew, blades-style dashboard, one statically linked libretro runner per core. In development; latest changes need PS3 hardware testing, not a finished release. Agent entry point: read README.md for full content and credits, AGENTS.md for working rules, and this file for the map. Hardware-test status is only what README/docs explicitly state; never claim untested builds work.
+
+## Start here
+
+- [README.md](README.md): full project description, instructions, status and credits
+- [AGENTS.md](AGENTS.md): rules for scanning/coding agents working in this repo
+- [Makefile](Makefile): repository path
+- [docs/STATUS.md](docs/STATUS.md): repository path
+- [docs/BUILD.md](docs/BUILD.md): repository path
+- [docs/HARDWARE_TEST.md](docs/HARDWARE_TEST.md): repository path
+- [src](src): repository path
+- [tests](tests): repository path
+
+## Optional
+
+- [GitHub repository](https://github.com/richard1222/Atari4PS3): source, issues and releases
